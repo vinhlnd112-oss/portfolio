@@ -190,7 +190,13 @@ section {
     text-align: center;
     border-radius: 8px;
     font-weight: 600;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.03);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18);
 }
 
 /* Projects Grid */
@@ -201,14 +207,17 @@ section {
 }
 
 .project-card {
+    background: var(--white);
     border: 1px solid #e2e8f0;
     padding: 25px;
     border-radius: 8px;
-    transition: transform 0.3s;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .project-card:hover {
     transform: translateY(-5px);
+    box-shadow: 0 14px 32px rgba(15, 23, 42, 0.18);
 }
 
 .project-card h3 {
