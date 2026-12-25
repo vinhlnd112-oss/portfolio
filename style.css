@@ -95,14 +95,14 @@ nav {
 
 .hero-text h2 {
     font-size: 1.25rem;
-    color: var(--text-light);
+    color: #e2e8f0;
     font-weight: 500;
     margin-bottom: 20px;
 }
 
 .bio {
     margin-bottom: 30px;
-    color: var(--text-light);
+    color: #e2e8f0;
 }
 
 .hero-image img {
@@ -110,8 +110,6 @@ nav {
     height: 260px;
     object-fit: cover;
     border-radius: 50%;
-    border: 5px solid var(--bg-light);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
 }
 
 /* Buttons */
